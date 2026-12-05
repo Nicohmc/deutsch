@@ -1,0 +1,1035 @@
+{
+  "schema": 1,
+  "lessons": [
+    {
+      "day": 1,
+      "level": "A1",
+      "title": "基本問候與自我介紹",
+      "de": "Hallo! Wie heißt du?",
+      "date": "2026-12-01",
+      "sound": "ch /ç/：舌面前中部靠近硬顎，氣流摩擦；不要發成 k。",
+      "soundWords": [
+        "ich",
+        "mich",
+        "dich",
+        "nicht"
+      ],
+      "grammar": "sein：ich bin，du bist，er/sie/es ist，wir sind，ihr seid，sie/Sie sind。變位動詞在普通陳述句第二位置。",
+      "examples": [
+        "Ich bin Anna.",
+        "Du bist nett.",
+        "Wie heißt du?"
+      ],
+      "words": [
+        [
+          1,
+          "Hallo",
+          "你好",
+          "/haˈloː/",
+          "感嘆詞",
+          "Hal-lo；第二音節重讀。",
+          "Hallo, Anna!",
+          "你好，Anna！"
+        ],
+        [
+          1,
+          "Danke",
+          "謝謝",
+          "/ˈdaŋkə/",
+          "感嘆詞",
+          "Dan-ke；ng 是鼻音。",
+          "Danke schön!",
+          "非常謝謝！"
+        ],
+        [
+          1,
+          "Bitte",
+          "請、不客氣",
+          "/ˈbɪtə/",
+          "感嘆詞",
+          "Bit-te；短 i。",
+          "Bitte schön!",
+          "不客氣！"
+        ],
+        [
+          1,
+          "Tschüss",
+          "再見",
+          "/tʃʏs/",
+          "感嘆詞",
+          "單音節；短 ü。",
+          "Tschüss, Anna!",
+          "再見，Anna！"
+        ],
+        [
+          1,
+          "ich",
+          "我",
+          "/ɪç/",
+          "代名詞",
+          "舌面靠近硬顎。",
+          "Ich bin Anna.",
+          "我是 Anna。"
+        ],
+        [
+          1,
+          "du",
+          "你",
+          "/duː/",
+          "代名詞",
+          "長 u。",
+          "Du bist nett.",
+          "你人很好。"
+        ],
+        [
+          1,
+          "sein",
+          "是",
+          "/zaɪ̯n/",
+          "不規則動詞",
+          "ich bin · du bist · er ist",
+          "Ich bin hier.",
+          "我在這裡。"
+        ]
+      ],
+      "patterns": [
+        [
+          1,
+          "Ich bin Anna.",
+          "我是 Anna。"
+        ],
+        [
+          1,
+          "Ich heiße Anna.",
+          "我叫 Anna。"
+        ],
+        [
+          1,
+          "Wie heißt du?",
+          "你叫什麼名字？"
+        ],
+        [
+          1,
+          "Wie geht es dir?",
+          "你好嗎？"
+        ],
+        [
+          1,
+          "Gut, danke. Und dir?",
+          "很好，謝謝。你呢？"
+        ]
+      ],
+      "quiz": [
+        [
+          "Danke 的意思？",
+          [
+            "你好",
+            "謝謝",
+            "再見"
+          ],
+          [
+            "謝謝"
+          ],
+          "Danke 表達感謝。"
+        ],
+        [
+          "Ich ___ Anna.",
+          [
+            "sein",
+            "bist",
+            "bin"
+          ],
+          [
+            "bin"
+          ],
+          "ich 搭配 bin。"
+        ],
+        [
+          "Du ___ nett.",
+          [
+            "bin",
+            "bist",
+            "ist"
+          ],
+          [
+            "bist"
+          ],
+          "du 搭配 bist。"
+        ],
+        [
+          "ich 的 ch 如何發音？",
+          [
+            "發 k",
+            "舌面靠近硬顎，氣流摩擦",
+            "發英文 ch"
+          ],
+          [
+            "舌面靠近硬顎，氣流摩擦"
+          ],
+          "清硬顎擦音 /ç/。"
+        ],
+        [
+          "中翻德：我叫 Anna。",
+          null,
+          [
+            "Ich heiße Anna."
+          ],
+          "heißen 的第一人稱。"
+        ],
+        [
+          "中翻德：你叫什麼名字？",
+          null,
+          [
+            "Wie heißt du?"
+          ],
+          "疑問詞後接動詞。"
+        ],
+        [
+          "對方說 Danke!，如何回答？",
+          null,
+          [
+            "Bitte!",
+            "Bitte schön!",
+            "Gern geschehen!",
+            "Gerne!"
+          ],
+          "Bitte 表示不客氣。"
+        ]
+      ],
+      "dialog": [
+        [
+          "Anna",
+          "Hallo! Wie heißt du?",
+          "你好！你叫什麼名字？"
+        ],
+        [
+          "Du",
+          "Ich heiße Alex.",
+          "我叫 Alex。"
+        ]
+      ],
+      "review": "試著問候並介紹姓名。",
+      "next": "依實際測驗結果安排複習；掌握後進入日常寒暄與 ü。"
+    },
+    {
+      "day": 2,
+      "level": "A1",
+      "title": "國家與語言",
+      "de": "Woher kommst du?",
+      "date": "2026-12-02",
+      "sound": "ei /aɪ̯/：開口滑向 i；ie /iː/：延長 i。",
+      "soundWords": [
+        "heiße",
+        "sein",
+        "nein",
+        "wie",
+        "Sie",
+        "viel"
+      ],
+      "grammar": "kommen：ich komme，du kommst，er kommt；來源用 aus。疑問詞問句：疑問詞＋變位動詞＋主詞。sprechen：ich spreche，du sprichst，er spricht。",
+      "examples": [
+        "Ich komme aus Taiwan.",
+        "Woher kommst du?",
+        "Ich lerne Deutsch."
+      ],
+      "words": [
+        [
+          2,
+          "woher",
+          "從哪裡",
+          "/voˈheːɐ̯/",
+          "疑問副詞",
+          "wo-her；w 發 /v/。",
+          "Woher kommst du?",
+          "你來自哪裡？"
+        ],
+        [
+          2,
+          "kommen",
+          "來、來自",
+          "/ˈkɔmən/",
+          "強變化動詞",
+          "kom-men；ich komme · du kommst · er kommt",
+          "Ich komme aus Taiwan.",
+          "我來自台灣。"
+        ],
+        [
+          2,
+          "aus",
+          "從、來自",
+          "/aʊ̯s/",
+          "介系詞",
+          "au 從開口滑向圓唇。",
+          "Ich komme aus Deutschland.",
+          "我來自德國。"
+        ],
+        [
+          2,
+          "Taiwan",
+          "台灣",
+          "/taɪ̯ˈvaːn/",
+          "專有名詞",
+          "通常不加冠詞。",
+          "Ich komme aus Taiwan.",
+          "我來自台灣。"
+        ],
+        [
+          2,
+          "Deutschland",
+          "德國",
+          "/ˈdɔɪ̯tʃlant/",
+          "專有名詞",
+          "Deutsch-land；字尾 d 清化。",
+          "Anna kommt aus Deutschland.",
+          "Anna 來自德國。"
+        ],
+        [
+          2,
+          "Deutsch",
+          "德文",
+          "/dɔɪ̯tʃ/",
+          "語言名詞",
+          "eu 為雙母音。",
+          "Ich lerne Deutsch.",
+          "我正在學德文。"
+        ],
+        [
+          2,
+          "sprechen",
+          "說",
+          "/ˈʃpʁɛçən/",
+          "不規則動詞",
+          "spre-chen；ich spreche · du sprichst · er spricht",
+          "Ich spreche ein bisschen Deutsch.",
+          "我會說一點德文。"
+        ]
+      ],
+      "patterns": [
+        [
+          2,
+          "Woher kommst du?",
+          "你來自哪裡？"
+        ],
+        [
+          2,
+          "Ich komme aus Taiwan.",
+          "我來自台灣。"
+        ],
+        [
+          2,
+          "Welche Sprachen sprichst du?",
+          "你會說哪些語言？"
+        ],
+        [
+          2,
+          "Ich spreche ein bisschen Deutsch.",
+          "我會說一點德文。"
+        ],
+        [
+          2,
+          "Ich lerne Deutsch.",
+          "我正在學德文。"
+        ]
+      ],
+      "quiz": [
+        [
+          "woher 的意思？",
+          [
+            "何時",
+            "從哪裡",
+            "為什麼"
+          ],
+          [
+            "從哪裡"
+          ],
+          "woher 詢問來源。"
+        ],
+        [
+          "Ich ___ aus Taiwan.",
+          [
+            "kommen",
+            "kommst",
+            "komme"
+          ],
+          [
+            "komme"
+          ],
+          "ich 加 -e。"
+        ],
+        [
+          "Du ___ aus Deutschland.",
+          [
+            "komme",
+            "kommst",
+            "kommen"
+          ],
+          [
+            "kommst"
+          ],
+          "du 加 -st。"
+        ],
+        [
+          "ei 的發音？",
+          [
+            "/iː/",
+            "/eː/",
+            "/aɪ̯/"
+          ],
+          [
+            "/aɪ̯/"
+          ],
+          "ei 是雙母音。"
+        ],
+        [
+          "Deutschland 與 Deutsch 分別是？",
+          [
+            "德國／德語",
+            "德語／德國"
+          ],
+          [
+            "德國／德語"
+          ],
+          "國家與語言。"
+        ],
+        [
+          "我來自台灣。",
+          null,
+          [
+            "Ich komme aus Taiwan.",
+            "Ich bin aus Taiwan."
+          ],
+          "來源用 aus。"
+        ],
+        [
+          "重組：du / Woher / kommst",
+          null,
+          [
+            "Woher kommst du?"
+          ],
+          "疑問詞＋動詞＋主詞。"
+        ],
+        [
+          "我正在學德文。",
+          null,
+          [
+            "Ich lerne Deutsch."
+          ],
+          "Deutsch 大寫。"
+        ],
+        [
+          "我會說一點德文。",
+          null,
+          [
+            "Ich spreche ein bisschen Deutsch.",
+            "Ich kann ein bisschen Deutsch sprechen."
+          ],
+          "ein bisschen 表示一點。"
+        ],
+        [
+          "回應 Danke!",
+          null,
+          [
+            "Bitte!",
+            "Bitte schön!",
+            "Gern geschehen!",
+            "Gerne!"
+          ],
+          "Bitte 回應感謝。"
+        ]
+      ],
+      "dialog": [
+        [
+          "Anna",
+          "Hallo! Wie heißt du?",
+          "你好！你叫什麼名字？"
+        ],
+        [
+          "Du",
+          "Ich heiße Alex.",
+          "我叫 Alex。"
+        ],
+        [
+          "Anna",
+          "Woher kommst du?",
+          "你來自哪裡？"
+        ],
+        [
+          "Du",
+          "Ich komme aus Taiwan.",
+          "我來自台灣。"
+        ]
+      ],
+      "review": "不看稿回想姓名、來源與居住地（依已學內容）。",
+      "next": "依實際測驗結果安排複習；掌握後進入日常寒暄與 ü。"
+    },
+    {
+      "day": 3,
+      "level": "A1",
+      "title": "居住地與城市",
+      "de": "Wo wohnst du?",
+      "date": "2026-12-03",
+      "sound": "w /v/：上齒碰下唇，聲帶振動；v 常發 /f/，但 Vase 發 /v/。",
+      "soundWords": [
+        "wo",
+        "wohnen",
+        "Wasser",
+        "Vater",
+        "vier",
+        "viel",
+        "Vase"
+      ],
+      "grammar": "wohnen：ich wohne，du wohnst，er wohnt；leben：ich lebe，du lebst，er lebt。aus 表示來源，in 表示居住地；是非問句動詞在句首。",
+      "examples": [
+        "Ich wohne in Taipeh.",
+        "Ich lebe in Taiwan.",
+        "Wohnst du hier?"
+      ],
+      "words": [
+        [
+          3,
+          "wohnen",
+          "居住",
+          "/ˈvoːnən/",
+          "規則動詞",
+          "woh-nen；ich wohne · du wohnst · er wohnt",
+          "Ich wohne in Taipeh.",
+          "我住在台北。"
+        ],
+        [
+          3,
+          "leben",
+          "生活",
+          "/ˈleːbən/",
+          "規則動詞",
+          "le-ben；ich lebe · du lebst · er lebt",
+          "Ich lebe in Taiwan.",
+          "我在台灣生活。"
+        ],
+        [
+          3,
+          "wo",
+          "在哪裡",
+          "/voː/",
+          "疑問副詞",
+          "長 o。",
+          "Wo wohnst du?",
+          "你住在哪裡？"
+        ],
+        [
+          3,
+          "in",
+          "在……",
+          "/ɪn/",
+          "介系詞",
+          "短 i。",
+          "Ich wohne in Berlin.",
+          "我住在柏林。"
+        ],
+        [
+          3,
+          "die Stadt",
+          "城市",
+          "/ʃtat/（Stadt）",
+          "陰性名詞",
+          "st 發 /ʃt/；複數 die Städte。",
+          "Berlin ist eine Stadt.",
+          "柏林是一座城市。"
+        ],
+        [
+          3,
+          "hier",
+          "這裡",
+          "/hiːɐ̯/",
+          "副詞",
+          "ie 為長母音。",
+          "Ich wohne hier.",
+          "我住在這裡。"
+        ]
+      ],
+      "patterns": [
+        [
+          3,
+          "Wo wohnst du?",
+          "你住在哪裡？"
+        ],
+        [
+          3,
+          "Ich wohne in Taipeh.",
+          "我住在台北。"
+        ],
+        [
+          3,
+          "Wo lebst du?",
+          "你在哪裡生活？"
+        ],
+        [
+          3,
+          "Ich lebe in Taiwan.",
+          "我在台灣生活。"
+        ],
+        [
+          3,
+          "Wohnst du hier?",
+          "你住在這裡嗎？"
+        ]
+      ],
+      "quiz": [
+        [
+          "wohnen 的意思？",
+          [
+            "學習",
+            "居住",
+            "說話"
+          ],
+          [
+            "居住"
+          ],
+          "wohnen 指居住。"
+        ],
+        [
+          "Ich ___ in Taipeh.",
+          [
+            "wohnen",
+            "wohnst",
+            "wohnt",
+            "wohne"
+          ],
+          [
+            "wohne"
+          ],
+          "ich 加 -e。"
+        ],
+        [
+          "Du ___ in Berlin.",
+          [
+            "wohne",
+            "wohnst",
+            "wohnen"
+          ],
+          [
+            "wohnst"
+          ],
+          "du 加 -st。"
+        ],
+        [
+          "Ich komme ___ Taiwan.",
+          [
+            "in",
+            "hier",
+            "aus"
+          ],
+          [
+            "aus"
+          ],
+          "來源使用 aus。"
+        ],
+        [
+          "wohnen 的 w 發什麼音？",
+          [
+            "/w/",
+            "/f/",
+            "/v/"
+          ],
+          [
+            "/v/"
+          ],
+          "濁唇齒擦音。"
+        ],
+        [
+          "Stadt 的冠詞？",
+          [
+            "der",
+            "die",
+            "das"
+          ],
+          [
+            "die"
+          ],
+          "陰性名詞。"
+        ],
+        [
+          "你住在哪裡？",
+          null,
+          [
+            "Wo wohnst du?",
+            "Wo lebst du?",
+            "Wo wohnen Sie?"
+          ],
+          "Wo 問位置。"
+        ],
+        [
+          "我住在台北。",
+          null,
+          [
+            "Ich wohne in Taipeh.",
+            "Ich wohne in Taipei.",
+            "Ich lebe in Taipeh.",
+            "Ich lebe in Taipei."
+          ],
+          "居住地用 in。"
+        ],
+        [
+          "重組：in / Ich / Taiwan / lebe",
+          null,
+          [
+            "Ich lebe in Taiwan."
+          ],
+          "動詞第二位置。"
+        ],
+        [
+          "我來自台灣。我正在學德文。",
+          null,
+          [
+            "Ich komme aus Taiwan. Ich lerne Deutsch.",
+            "Ich bin aus Taiwan. Ich lerne Deutsch."
+          ],
+          "來源用 aus；Deutsch 大寫。"
+        ]
+      ],
+      "dialog": [
+        [
+          "Anna",
+          "Hallo! Wie heißt du?",
+          "你好！你叫什麼名字？"
+        ],
+        [
+          "Du",
+          "Ich heiße Alex.",
+          "我叫 Alex。"
+        ],
+        [
+          "Anna",
+          "Woher kommst du?",
+          "你來自哪裡？"
+        ],
+        [
+          "Du",
+          "Ich komme aus Taiwan.",
+          "我來自台灣。"
+        ],
+        [
+          "Anna",
+          "Wo wohnst du?",
+          "你住在哪裡？"
+        ],
+        [
+          "Du",
+          "Ich wohne in Taipeh.",
+          "我住在台北。"
+        ]
+      ],
+      "review": "不看稿回想姓名、來源與居住地（依已學內容）。",
+      "next": "依實際測驗結果安排複習；掌握後進入日常寒暄與 ü。"
+    },
+    {
+      "day": 4,
+      "level": "A1",
+      "title": "前三堂整合複習",
+      "de": "Ich stelle mich vor.",
+      "date": "2026-12-04",
+      "sound": "複習 ch、ei、ie、w、v，先純聽，再慢速模仿，最後自然跟讀。",
+      "soundWords": [
+        "ich",
+        "heiße",
+        "wie",
+        "wohnen",
+        "Vater"
+      ],
+      "grammar": "kommen、wohnen、leben 的現在式：ich -e，du -st，er/sie -t。Woher 問來源，Wo 問位置。",
+      "examples": [
+        "Ich komme aus Taiwan.",
+        "Ich wohne in Taipeh.",
+        "Woher kommst du?",
+        "Wo wohnst du?"
+      ],
+      "words": [
+        [
+          2,
+          "kommen",
+          "來、來自",
+          "/ˈkɔmən/",
+          "強變化動詞",
+          "kom-men；ich komme · du kommst · er kommt",
+          "Ich komme aus Taiwan.",
+          "我來自台灣。"
+        ],
+        [
+          2,
+          "aus",
+          "從、來自",
+          "/aʊ̯s/",
+          "介系詞",
+          "au 從開口滑向圓唇。",
+          "Ich komme aus Deutschland.",
+          "我來自德國。"
+        ],
+        [
+          2,
+          "sprechen",
+          "說",
+          "/ˈʃpʁɛçən/",
+          "不規則動詞",
+          "spre-chen；ich spreche · du sprichst · er spricht",
+          "Ich spreche ein bisschen Deutsch.",
+          "我會說一點德文。"
+        ],
+        [
+          3,
+          "wohnen",
+          "居住",
+          "/ˈvoːnən/",
+          "規則動詞",
+          "woh-nen；ich wohne · du wohnst · er wohnt",
+          "Ich wohne in Taipeh.",
+          "我住在台北。"
+        ],
+        [
+          3,
+          "leben",
+          "生活",
+          "/ˈleːbən/",
+          "規則動詞",
+          "le-ben；ich lebe · du lebst · er lebt",
+          "Ich lebe in Taiwan.",
+          "我在台灣生活。"
+        ],
+        [
+          3,
+          "in",
+          "在……",
+          "/ɪn/",
+          "介系詞",
+          "短 i。",
+          "Ich wohne in Berlin.",
+          "我住在柏林。"
+        ]
+      ],
+      "patterns": [
+        [
+          1,
+          "Ich bin Anna.",
+          "我是 Anna。"
+        ],
+        [
+          1,
+          "Ich heiße Anna.",
+          "我叫 Anna。"
+        ],
+        [
+          1,
+          "Wie heißt du?",
+          "你叫什麼名字？"
+        ],
+        [
+          1,
+          "Wie geht es dir?",
+          "你好嗎？"
+        ],
+        [
+          1,
+          "Gut, danke. Und dir?",
+          "很好，謝謝。你呢？"
+        ],
+        [
+          2,
+          "Woher kommst du?",
+          "你來自哪裡？"
+        ],
+        [
+          2,
+          "Ich komme aus Taiwan.",
+          "我來自台灣。"
+        ],
+        [
+          2,
+          "Welche Sprachen sprichst du?",
+          "你會說哪些語言？"
+        ],
+        [
+          2,
+          "Ich spreche ein bisschen Deutsch.",
+          "我會說一點德文。"
+        ],
+        [
+          2,
+          "Ich lerne Deutsch.",
+          "我正在學德文。"
+        ],
+        [
+          3,
+          "Wo wohnst du?",
+          "你住在哪裡？"
+        ],
+        [
+          3,
+          "Ich wohne in Taipeh.",
+          "我住在台北。"
+        ],
+        [
+          3,
+          "Wo lebst du?",
+          "你在哪裡生活？"
+        ],
+        [
+          3,
+          "Ich lebe in Taiwan.",
+          "我在台灣生活。"
+        ],
+        [
+          3,
+          "Wohnst du hier?",
+          "你住在這裡嗎？"
+        ]
+      ],
+      "quiz": [
+        [
+          "Ich ___ aus Taiwan.",
+          [
+            "kommen",
+            "komme",
+            "kommst"
+          ],
+          [
+            "komme"
+          ],
+          "ich 加 -e。"
+        ],
+        [
+          "Du ___ in Berlin.",
+          [
+            "wohnen",
+            "wohne",
+            "wohnst"
+          ],
+          [
+            "wohnst"
+          ],
+          "du 加 -st。"
+        ],
+        [
+          "Anna ___ in Deutschland.（leben）",
+          [
+            "lebst",
+            "leben",
+            "lebt"
+          ],
+          [
+            "lebt"
+          ],
+          "第三人稱加 -t。"
+        ],
+        [
+          "Ich wohne ___ Taipeh.",
+          [
+            "aus",
+            "in",
+            "wo"
+          ],
+          [
+            "in"
+          ],
+          "居住地用 in。"
+        ],
+        [
+          "哪個單字中的 ei 發 /aɪ̯/？",
+          [
+            "wie",
+            "hier",
+            "heiße"
+          ],
+          [
+            "heiße"
+          ],
+          "ei 發 /aɪ̯/。"
+        ],
+        [
+          "wohnen 的 w 發什麼音？",
+          [
+            "/f/",
+            "/w/",
+            "/v/"
+          ],
+          [
+            "/v/"
+          ],
+          "德文 w 發 /v/。"
+        ],
+        [
+          "重組：du / Woher / kommst",
+          null,
+          [
+            "Woher kommst du?"
+          ],
+          "疑問詞＋變位動詞＋主詞。"
+        ],
+        [
+          "我正在學德文。",
+          null,
+          [
+            "Ich lerne Deutsch."
+          ],
+          "Deutsch 大寫。"
+        ],
+        [
+          "我來自台灣。我住在台北。",
+          null,
+          [
+            "Ich komme aus Taiwan. Ich wohne in Taipeh.",
+            "Ich komme aus Taiwan. Ich wohne in Taipei."
+          ],
+          "來源與居住地。"
+        ],
+        [
+          "Welche Sprachen sprichst du?",
+          null,
+          [],
+          "自由作答，待老師批改。"
+        ]
+      ],
+      "dialog": [
+        [
+          "Anna",
+          "Hallo! Wie heißt du?",
+          "你好！你叫什麼名字？"
+        ],
+        [
+          "Du",
+          "Ich heiße Alex.",
+          "我叫 Alex。"
+        ],
+        [
+          "Anna",
+          "Woher kommst du?",
+          "你來自哪裡？"
+        ],
+        [
+          "Du",
+          "Ich komme aus Taiwan.",
+          "我來自台灣。"
+        ],
+        [
+          "Anna",
+          "Wo wohnst du?",
+          "你住在哪裡？"
+        ],
+        [
+          "Du",
+          "Ich wohne in Taipeh.",
+          "我住在台北。"
+        ],
+        [
+          "Anna",
+          "Sprichst du Deutsch?",
+          "你會說德文嗎？"
+        ],
+        [
+          "Du",
+          "Ja, ein bisschen.",
+          "是的，一點點。"
+        ]
+      ],
+      "review": "不看稿回想姓名、來源與居住地（依已學內容）。",
+      "next": "依實際測驗結果安排複習；掌握後進入日常寒暄與 ü。"
+    }
+  ]
+}
